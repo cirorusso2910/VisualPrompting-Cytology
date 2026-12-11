@@ -24,7 +24,7 @@ def get_parameters(mode: str,
 
 def experiments_parser() -> argparse.ArgumentParser:
     """
-    Command line parameters of the scripts that read the experiments of the article (the other parameters are the default ones)
+    Command line parameters of the scripts that read several experiments (the other parameters are the default ones)
 
     :return: parser
     """
@@ -43,7 +43,7 @@ def get_experiment_parameters(mode: str,
                               parameters: argparse.Namespace,
                               **values) -> argparse.Namespace:
     """
-    Parameters of an experiment of the article
+    Parameters of an experiment, from the command line parameters of the script
 
     :param mode: execution mode
     :param parameters: command line parameters (experiments_parser)

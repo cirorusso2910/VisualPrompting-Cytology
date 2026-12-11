@@ -1,7 +1,7 @@
 # ------------------ #
 # PARAMETERS DEFAULT #
 # ------------------ #
-# default values = settings of the article
+# default values = settings of the experiments (bash folder)
 
 parameters_default = {
 

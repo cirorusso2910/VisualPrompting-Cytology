@@ -6,7 +6,7 @@ export CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES:-0}
 # folders: entry of net/initialization/config/default/default.yaml
 WHERE=${WHERE:-home}
 
-# settings of the article
+# settings of the experiments
 DATASET="--where=$WHERE --dataset=HMCHH-TCT"
 TRAINING="--do_dataset_augmentation --epochs=50 --lr_patience=20 --batch_size_train=8 --learning_rate=1e-4 --optimizer=AdamW"
 YOLO="--yolo_version=v26l"

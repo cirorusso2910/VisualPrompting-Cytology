@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the article."
+message: "If you use this code, please cite it as below."
 title: "VisualPrompting-Cytology"
 type: software
 license: AGPL-3.0-only
@@ -25,6 +25,5 @@ authors: &authors
 preferred-citation:
   type: article
   title: "Visual Prompting for Abnormal Cell Detection in Cervical Cytology: A Comparative Study of YOLOE-26 and YOLO26"
-  journal: "Applied Sciences"
-  status: submitted
+  year: 2026
   authors: *authors
