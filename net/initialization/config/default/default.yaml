@@ -1,0 +1,9 @@
+# Folders used by the code, selected with --where (default: home).
+# Relative paths are relative to the root of the repository; absolute paths are used as they are.
+# Add a new entry to keep datasets or experiments on another disk.
+
+home:
+  datasets: datasets
+  doc: doc
+  experiments: experiments
+  experiments_complete: experiments-complete

@@ -1,0 +1,3 @@
+ultralytics:
+  test: test-ultralytics
+  metrics_test_ultralytics: metrics-test-ultralytics

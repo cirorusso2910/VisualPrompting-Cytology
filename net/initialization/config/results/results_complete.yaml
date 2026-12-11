@@ -1,0 +1,2 @@
+metrics:
+  test_ultralytics_mean: metrics-test-ultralytics-mean|{experiment_ID}.csv

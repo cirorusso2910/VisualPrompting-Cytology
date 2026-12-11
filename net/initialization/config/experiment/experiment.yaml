@@ -1,0 +1,5 @@
+ultralytics:
+  test: test-ultralytics
+  weights: weights
+  metrics_test_ultralytics: metrics-test-ultralytics
+  output_test_ultralytics: output-test-ultralytics

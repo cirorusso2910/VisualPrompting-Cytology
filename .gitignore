@@ -1,0 +1,21 @@
+# data, experiments and generated files
+/datasets/
+/experiments/
+/experiments-complete/
+/figures/
+
+# weights
+*.pt
+*.ts
+*.onnx
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editors
+.idea/
+.vscode/
+.DS_Store

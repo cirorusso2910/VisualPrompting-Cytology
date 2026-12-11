@@ -1,0 +1,7 @@
+path: "HMCHH-TCT/2-fold"  # relative to the datasets folder (net/initialization/config/default/default.yaml)
+train: "images/train"
+val: "images/validation"
+test: "images/test"
+
+names:
+  0: nuclei

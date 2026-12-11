@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "VisualPrompting-Cytology"
+type: software
+license: AGPL-3.0-only
+authors: &authors
+  - family-names: Russo
+    given-names: Ciro
+    orcid: "https://orcid.org/0009-0002-8751-8605"
+  - family-names: Cantone
+    given-names: Marco
+    orcid: "https://orcid.org/0000-0002-6225-6680"
+  - family-names: Paolo
+    given-names: Domenico
+    orcid: "https://orcid.org/0009-0001-8997-2839"
+  - family-names: Molinara
+    given-names: Mario
+    orcid: "https://orcid.org/0000-0002-6144-0654"
+  - family-names: Bria
+    given-names: Alessandro
+    orcid: "https://orcid.org/0000-0002-2895-6544"
+  - family-names: Marrocco
+    given-names: Claudio
+    orcid: "https://orcid.org/0000-0003-0840-7350"
+preferred-citation:
+  type: article
+  title: "Visual Prompting for Abnormal Cell Detection in Cervical Cytology: A Comparative Study of YOLOE-26 and YOLO26"
+  journal: "Applied Sciences"
+  status: submitted
+  authors: *authors

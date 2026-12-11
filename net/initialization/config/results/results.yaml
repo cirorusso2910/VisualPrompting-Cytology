@@ -1,0 +1,9 @@
+metrics:
+  test_ultralytics: metrics-test-ultralytics|{experiment_ID}.csv
+
+model:
+  best: best.pt
+  last: last.pt
+
+predictions:
+  test_ultralytics: predictions.json
